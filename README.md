@@ -21,6 +21,7 @@ My LeetCode DSA solutions in Java
 | [0733-flood-fill](https://github.com/Mohit777singh/leetcode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Mohit777singh/leetcode/tree/master/0735-asteroid-collision) |
 | [0907-sum-of-subarray-minimums](https://github.com/Mohit777singh/leetcode/tree/master/0907-sum-of-subarray-minimums) |
+| [1020-number-of-enclaves](https://github.com/Mohit777singh/leetcode/tree/master/1020-number-of-enclaves) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit777singh/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Hash Table
 |  |
@@ -45,6 +46,7 @@ My LeetCode DSA solutions in Java
 | [0200-number-of-islands](https://github.com/Mohit777singh/leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Mohit777singh/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/Mohit777singh/leetcode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Mohit777singh/leetcode/tree/master/1020-number-of-enclaves) |
 ## Algorithm X
 |  |
 | ------- |
@@ -208,6 +210,7 @@ My LeetCode DSA solutions in Java
 | [0662-maximum-width-of-binary-tree](https://github.com/Mohit777singh/leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Mohit777singh/leetcode/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Mohit777singh/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/Mohit777singh/leetcode/tree/master/1020-number-of-enclaves) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mohit777singh/leetcode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -252,6 +255,7 @@ My LeetCode DSA solutions in Java
 | [0662-maximum-width-of-binary-tree](https://github.com/Mohit777singh/leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Mohit777singh/leetcode/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Mohit777singh/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/Mohit777singh/leetcode/tree/master/1020-number-of-enclaves) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mohit777singh/leetcode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## DP on Trees
 |  |
@@ -292,6 +296,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0200-number-of-islands](https://github.com/Mohit777singh/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Mohit777singh/leetcode/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Mohit777singh/leetcode/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
