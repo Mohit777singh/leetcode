@@ -25,6 +25,7 @@ My LeetCode DSA solutions in Java
 | [0907-sum-of-subarray-minimums](https://github.com/Mohit777singh/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [1020-number-of-enclaves](https://github.com/Mohit777singh/leetcode/tree/master/1020-number-of-enclaves) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit777singh/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/Mohit777singh/leetcode/tree/master/2256-minimum-average-difference) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Mohit777singh/leetcode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Hash Table
 |  |
@@ -151,6 +152,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Mohit777singh/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit777singh/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/Mohit777singh/leetcode/tree/master/2256-minimum-average-difference) |
 ## Simulation
 |  |
 | ------- |
