@@ -26,6 +26,7 @@ My LeetCode DSA solutions in Java
 | [1020-number-of-enclaves](https://github.com/Mohit777singh/leetcode/tree/master/1020-number-of-enclaves) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit777singh/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Mohit777singh/leetcode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Mohit777singh/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Mohit777singh/leetcode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Hash Table
 |  |
@@ -37,6 +38,7 @@ My LeetCode DSA solutions in Java
 | [0229-majority-element-ii](https://github.com/Mohit777singh/leetcode/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/Mohit777singh/leetcode/tree/master/0496-next-greater-element-i) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Mohit777singh/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2295-replace-elements-in-an-array](https://github.com/Mohit777singh/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -158,6 +160,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0054-spiral-matrix](https://github.com/Mohit777singh/leetcode/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/Mohit777singh/leetcode/tree/master/0735-asteroid-collision) |
+| [2295-replace-elements-in-an-array](https://github.com/Mohit777singh/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
