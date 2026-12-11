@@ -20,6 +20,7 @@ My LeetCode DSA solutions in Java
 | [0463-island-perimeter](https://github.com/Mohit777singh/leetcode/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/Mohit777singh/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Mohit777singh/leetcode/tree/master/0503-next-greater-element-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/Mohit777singh/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/Mohit777singh/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Mohit777singh/leetcode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Mohit777singh/leetcode/tree/master/0735-asteroid-collision) |
@@ -38,6 +39,7 @@ My LeetCode DSA solutions in Java
 | [0169-majority-element](https://github.com/Mohit777singh/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Mohit777singh/leetcode/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/Mohit777singh/leetcode/tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/Mohit777singh/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Mohit777singh/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2295-replace-elements-in-an-array](https://github.com/Mohit777singh/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Backtracking
@@ -155,6 +157,7 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Mohit777singh/leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/Mohit777singh/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit777singh/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Mohit777singh/leetcode/tree/master/2256-minimum-average-difference) |
 ## Simulation
