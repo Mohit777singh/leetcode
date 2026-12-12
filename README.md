@@ -9,6 +9,7 @@ My LeetCode DSA solutions in Java
 | [0037-sudoku-solver](https://github.com/Mohit777singh/leetcode/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/Mohit777singh/leetcode/tree/master/0042-trapping-rain-water) |
 | [0054-spiral-matrix](https://github.com/Mohit777singh/leetcode/tree/master/0054-spiral-matrix) |
+| [0088-merge-sorted-array](https://github.com/Mohit777singh/leetcode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mohit777singh/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mohit777singh/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Mohit777singh/leetcode/tree/master/0169-majority-element) |
@@ -80,6 +81,7 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Mohit777singh/leetcode/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/Mohit777singh/leetcode/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/Mohit777singh/leetcode/tree/master/0142-linked-list-cycle-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -136,6 +138,7 @@ My LeetCode DSA solutions in Java
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Mohit777singh/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Mohit777singh/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mohit777singh/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Mohit777singh/leetcode/tree/master/0229-majority-element-ii) |
