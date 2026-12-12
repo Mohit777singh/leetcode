@@ -24,6 +24,7 @@ My LeetCode DSA solutions in Java
 | [0503-next-greater-element-ii](https://github.com/Mohit777singh/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Mohit777singh/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/Mohit777singh/leetcode/tree/master/0695-max-area-of-island) |
+| [0724-find-pivot-index](https://github.com/Mohit777singh/leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Mohit777singh/leetcode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Mohit777singh/leetcode/tree/master/0735-asteroid-collision) |
 | [0907-sum-of-subarray-minimums](https://github.com/Mohit777singh/leetcode/tree/master/0907-sum-of-subarray-minimums) |
@@ -163,6 +164,7 @@ My LeetCode DSA solutions in Java
 | [0209-minimum-size-subarray-sum](https://github.com/Mohit777singh/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Mohit777singh/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Mohit777singh/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/Mohit777singh/leetcode/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit777singh/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Mohit777singh/leetcode/tree/master/2256-minimum-average-difference) |
 ## Simulation
