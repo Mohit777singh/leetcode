@@ -8,6 +8,7 @@ My LeetCode DSA solutions in Java
 | ------- |
 | [0037-sudoku-solver](https://github.com/Mohit777singh/leetcode/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/Mohit777singh/leetcode/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/Mohit777singh/leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Mohit777singh/leetcode/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/Mohit777singh/leetcode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mohit777singh/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -37,6 +38,7 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Mohit777singh/leetcode/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/Mohit777singh/leetcode/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mohit777singh/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0142-linked-list-cycle-ii](https://github.com/Mohit777singh/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Mohit777singh/leetcode/tree/master/0169-majority-element) |
@@ -130,6 +132,7 @@ My LeetCode DSA solutions in Java
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Mohit777singh/leetcode/tree/master/0049-group-anagrams) |
 | [0402-remove-k-digits](https://github.com/Mohit777singh/leetcode/tree/master/0402-remove-k-digits) |
 ## Greedy
 |  |
@@ -139,6 +142,7 @@ My LeetCode DSA solutions in Java
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Mohit777singh/leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Mohit777singh/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Mohit777singh/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mohit777singh/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
