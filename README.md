@@ -10,6 +10,7 @@ My LeetCode DSA solutions in Java
 | [0042-trapping-rain-water](https://github.com/Mohit777singh/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Mohit777singh/leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Mohit777singh/leetcode/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/Mohit777singh/leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Mohit777singh/leetcode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mohit777singh/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mohit777singh/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -143,6 +144,7 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Mohit777singh/leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Mohit777singh/leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Mohit777singh/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Mohit777singh/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mohit777singh/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -348,4 +350,8 @@ My LeetCode DSA solutions in Java
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Mohit777singh/leetcode/tree/master/0785-is-graph-bipartite) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Mohit777singh/leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
