@@ -35,6 +35,7 @@ My LeetCode DSA solutions in Java
 | [2256-minimum-average-difference](https://github.com/Mohit777singh/leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Mohit777singh/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Mohit777singh/leetcode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mohit777singh/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -173,6 +174,7 @@ My LeetCode DSA solutions in Java
 | [0724-find-pivot-index](https://github.com/Mohit777singh/leetcode/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohit777singh/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Mohit777singh/leetcode/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mohit777singh/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
